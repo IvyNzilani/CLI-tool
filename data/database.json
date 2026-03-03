@@ -1,0 +1,15 @@
+[
+    {
+        "name": "Alex",
+        "projects": [
+            {
+                "title": "CLI Tool",
+                "tasks": []
+            },
+            {
+                "title": "Another Project",
+                "tasks": []
+            }
+        ]
+    }
+]
